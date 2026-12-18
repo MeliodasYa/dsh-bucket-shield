@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <rect width="880" height="340" rx="22" fill="#F5F5F7"/>
+  <rect x="20" y="20" width="840" height="54" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <rect x="36" y="33" width="28" height="28" rx="8" fill="#059669"/>
+  <path d="M5 6L19 6L17 19L7 19L5 6M5 10L19 10M9 14L15 14" transform="translate(38 35) scale(1)" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F">Bucket Shield</text>
+  <text x="76" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Long Presign &gt;1h · public-read ACL · Unpinned Key · No PUT Cap · Missing SSE</text>
+  <rect x="716" y="34" width="128" height="26" rx="13" fill="#0071E3"/>
+  <text x="780" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Audit Object Storage</text>
+  <rect x="20" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Files</text>
+  <text x="36" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#1D1D1F" font-variant-numeric="tabular-nums">38</text>
+  <rect x="234" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="250" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Bucket Risks</text>
+  <text x="250" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#D70015" font-variant-numeric="tabular-nums">5</text>
+  <rect x="448" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="464" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">TTL Cap</text>
+  <text x="464" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#0071E3" font-variant-numeric="tabular-nums">300 sec</text>
+  <rect x="662" y="88" width="198" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="678" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Upload</text>
+  <text x="678" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#248A3D" font-variant-numeric="tabular-nums">Prefix + 10MB</text>
+  <rect x="20" y="176" width="840" height="144" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="38" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#B25000">s3.ts:9:24 — BUCKET_PRESIGNED_TTL_TOO_LONG (expiresIn: 604800)</text>
+  <text x="38" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">s3.ts:13:5 — BUCKET_PUBLIC_READ_OBJECT_ACL (ACL: 'public-read')</text>
+  <text x="38" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">s3.ts:15:5 — BUCKET_UNPINNED_USER_OBJECT_KEY (Key: req.body.filename)</text>
+  <text x="38" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#248A3D">POLICY READY — tenant/UUID key · expiresIn &lt;= 300s · AES256/KMS SSE</text>
+</svg>
