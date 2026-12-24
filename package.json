@@ -1,7 +1,7 @@
 {
   "name": "dsh-bucket-shield",
   "version": "0.1.0",
-  "description": "Zero-token S3/GCS/R2 object storage & presigned URL auditor for JS/TS and Python: flags overlong presigned URL TTLs (> 3600s), public-read/public-read-write object ACLs, unpinned object keys containing raw req input, presigned PUT uploads omitting Content-Type/length conditions, and putObject missing server-side encryption, plus a prefix-pinned short-TTL upload policy validator.",
+  "description": "Zero-token S3/GCS/R2 object storage & presigned URL auditor for JS/TS and Python: flags overlong presigned URL TTLs (> 3600s), public-read ACLs, unpinned keys from raw user input, presigned PUTs without Content-Type/length limits, and unencrypted putObject calls, plus an upload policy validator.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
